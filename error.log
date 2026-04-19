@@ -1,0 +1,2 @@
+2026-04-19T12:40:20.361391100 | NumberFormatException | For input string: "abc" | Line: abc
+2026-04-19T12:40:20.367339300 | InvalidScoreException | Score out of range: -5 | Line: -5
